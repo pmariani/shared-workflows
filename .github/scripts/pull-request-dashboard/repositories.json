@@ -117,7 +117,8 @@
   },
   {
     "name": "otel-arrow",
-    "approver_teams": ["arrow-approvers"]
+    "approver_teams": ["arrow-approvers"],
+    "labels_to_display": ["size*", "stale"]
   },
   {
     "name": "opentelemetry-ebpf-profiler",
